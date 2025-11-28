@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="/css/index.css">
+  <title>Resumo Inteligente</title>
+</head>
+<body>
+<div class="container">
+  <h1>Resumo Inteligente</h1>
+
+  <form method="post" th:action="@{/summarize}">
+    <label>Cole o texto aqui:</label><br/>
+    <textarea name="text"></textarea><br/><br/>
+    <button type="submit" class="btn">Gerar Resumo</button>
+  </form>
+
+  <p th:if="${error}" th:text="${error}" class="error"></p>
+
+  <hr/>
+</div>
+</body>
+</html>

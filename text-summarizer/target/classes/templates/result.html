@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumo Gerado</title>
+    <link rel="stylesheet" href="/css/result.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Resumo Gerado</h1>
+
+    <div class="card">
+        <h2>Resumo:</h2>
+        <p class="texto" th:text="${summary}"></p>
+    </div>
+
+    <div class="card">
+        <h2>Texto original:</h2>
+        <p class="texto" th:text="${original}"></p>
+    </div>
+
+    <p class="id">ID: <span th:text="${id}"></span></p>
+
+    <div class="links">
+        <a href="/" class="btn">Voltar</a>
+    </div>
+</div>
+
+</body>
+</html>

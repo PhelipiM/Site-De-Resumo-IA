@@ -1,0 +1,5 @@
+com\example\summarizer\controller\SummaryController.class
+com\example\summarizer\SummarizerApplication.class
+com\example\summarizer\repository\SummaryRepository.class
+com\example\summarizer\model\SummaryEntity.class
+com\example\summarizer\service\GeminiService.class
